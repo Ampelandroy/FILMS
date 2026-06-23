@@ -1,0 +1,3 @@
+public enum Langue {
+    FRANCAIS, ANGLAIS, ESPAGNOL, MALAGASY, JAPONAIS, VOSTFR
+}
